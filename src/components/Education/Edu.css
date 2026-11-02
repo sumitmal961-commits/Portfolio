@@ -1,0 +1,140 @@
+.study {
+    padding: 50px 0;
+    /* text-align: center; */
+}
+
+.edu-title {
+    padding: 15px 30px;
+    color: white;
+    margin-bottom: 80px;
+    font-size: 20px;
+    border-radius: 10px;
+    background-color: #24154c;
+}
+
+.edu1 {
+    position: relative;
+    margin: 50px 0 70px;
+    text-align: center;
+}
+
+.edu1 img {
+    width: 450px;
+    height: 100%;
+
+}
+
+.edu-card {
+    position: absolute;
+    top: 85%;
+    left: 0;
+    animation: eduAnime 5s 1;
+    animation-iteration-count: infinite;
+    width: 160px;
+    height: 130px;
+}
+
+
+
+.education-card {
+    position: relative;
+    width: 100%;
+    min-height: 140px;
+    margin-bottom: 25px;
+    padding: 15px 35px;
+    border: 1px solid rgba(190, 130, 255, 0.45);
+    border-radius: 14px;
+    box-shadow: 0 0 15px rgba(150, 70, 255, 0.08);
+    transition: all 0.3s ease;
+}
+
+.education-card:hover {
+    transform: translateY(-5px);
+    border-color: #c46cff;
+    box-shadow: 0 0 25px rgba(190, 80, 255, 0.25);
+}
+
+.education-year {
+    text-align: center;
+    color: #35ff83;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.education-content {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.education-icon {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    border: 2px solid #d48aff;
+    border-radius: 5px;
+    color: #e0a2ff;
+    font-size: 27px;
+}
+
+.education-text h3 {
+    margin: 0 0 8px;
+    font-size: 21px;
+    font-weight: 700;
+    color: white;
+    padding-right: 8px;
+}
+
+.education-text p {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 600;
+    color: #eeeeee;
+}
+
+
+@media (max-width: 575.98px) {
+
+    .edu1 img {
+        width: 250px;
+        margin-top: -30px;
+    }
+
+    .education-card {
+        padding: 18px 20px;
+    }
+
+    .education-text h3 {
+        margin: 0 0 5px;
+        font-size: 15px;
+    }
+
+    .education-year {
+        font-size: 13px;
+        margin-bottom: 8px;
+    }
+
+    .education-text p {
+        font-size: 13px;
+    }
+
+    .edu-title{
+        font-size: 15px;
+    }
+}
+
+
+
+
+
+@media (min-width: 576px) and (max-width: 767.98px) {}
+
+@media (min-width: 768px) and (max-width: 991.98px) {}
+
+@media (min-width: 992px) and (max-width: 1199.98px) {}
+
+@media (min-width: 1200px) {}

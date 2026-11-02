@@ -1,0 +1,167 @@
+@keyframes slide {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+.skills-section {
+  background: #08071c;
+  padding: 90px 0 20px 0;
+  overflow: hidden;
+  height: 80vh;
+}
+
+.skills-title {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 70px;
+}
+
+
+.skills-title::before {
+  content: "";
+  position: absolute;
+  width: 70%;
+  height: 1px;
+  background: #8b5cf6;
+  top: 50%;
+}
+
+.skills-title span {
+  position: relative;
+  z-index: 1;
+  background: #7137a5;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 5px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.logos {
+  overflow: hidden;
+  padding: 60px 0;
+  background: #08071c;
+  white-space: nowrap;
+  position: relative;
+  display: flex;
+  gap: 30px;
+}
+
+.logos::before,
+.logos::after {
+  position: absolute;
+  top: 0;
+  width: 250px;
+  height: 100%;
+  content: "";
+  z-index: 2;
+}
+
+.logos::before {
+  left: 0;
+  /* background: linear-gradient(to left, rgba(8, 7, 28, 0), #08071c); */
+}
+
+.logos::after {
+  right: 0;
+  /* background: linear-gradient(to right, rgba(8, 7, 28, 0), #08071c); */
+}
+
+.logos:hover .logos-slide {
+  animation-play-state: paused;
+}
+
+.logos-slide {
+  display: flex;
+  gap: 30px;
+  animation: slide 35s infinite linear
+}
+
+.logos-slide .skill-logo {
+  display: inline-block;
+  width: 200px;
+  height: auto;
+  border: 1px solid black;
+  text-align: center;
+  padding: 20px;
+  flex-direction: column;
+  background: rgba(35, 30, 70, 0.7);
+  border: 1px solid rgba(150, 100, 255, 0.25);
+  border-radius: 8px;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.logos-slide .skill-logo img {
+  height: 70px;
+  width: 70px;
+  object-fit: contain;
+  margin-bottom: 12px;
+}
+
+.skill-logo p {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 100;
+}
+
+.skill-logo:hover {
+  border-color: #a855f7;
+
+  transform: scale(1.1);
+
+  box-shadow: 0 0 20px rgba(168, 85, 247, 0.4);
+  cursor: pointer;
+}
+
+
+@media (max-width: 575.98px) {
+
+  .skills-section {
+    padding: 0px 0;
+  }
+
+  .skills-title {
+    margin-bottom: 5px;
+  }
+
+  .skills-title span {
+    font-size: 13px;
+  }
+
+  .logos-slide .skill-logo {
+    width: 100px;
+    height: 100px;
+    padding: 12px;
+  }
+
+  .logos-slide .skill-logo img {
+    height: 40px;
+    width: 40px;
+  }
+}
+
+
+@media (min-width: 576px) and (max-width: 767.98px) {}
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+
+  .skills-section{
+    padding: 0;
+  }
+
+  .skills-title{
+    margin: 0;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199.98px) {}
+
+@media (min-width: 1200px) {}

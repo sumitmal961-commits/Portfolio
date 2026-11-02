@@ -1,0 +1,115 @@
+.code-card {
+  width: 660px;
+  height: 480px;
+  background: #0d112b;
+  border: 1px solid #393f9a;
+  border-radius: 10px;
+  box-shadow:
+    0 0 20px rgba(80, 60, 200, 0.25),
+    inset 0 0 30px rgba(50, 40, 150, 0.1);
+  overflow: hidden;
+}
+
+.window-buttons {
+  height: 52px;
+  border-bottom: 1px solid #393f9a;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-left: 30px;
+}
+
+.window-buttons span {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+}
+
+.red {
+  background: #ff4d5e;
+}
+
+.yellow {
+  background: #ffbd45;
+}
+
+.white {
+  background: #b9f5d0;
+}
+
+.code {
+  margin: 0;
+  padding: 32px;
+  font-family: "Courier New", monospace;
+  font-size: 15px;
+  line-height: 1.65;
+  color: #f1f1f1;
+  white-space: pre-wrap;
+}
+
+/* Syntax colors */
+
+.pink {
+  color: #ff007f;
+}
+
+.blue {
+  color: #66d9ef;
+}
+
+.cyan {
+  color: #58d5ff;
+}
+
+.property {
+  color: #f1f1f1;
+}
+
+.orange {
+  color: #ffc400;
+}
+
+
+
+@media (max-width: 575.98px) {
+
+  .code-card {
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow: hidden;
+    height: auto !important;
+    margin-top: 25px;
+  }
+
+  .code {
+    margin: 0;
+    padding: 15px 11px;
+    font-size: 12px;
+  }
+
+  .buttons button {
+    padding: 8px 8px;
+  }
+
+  .window-buttons {
+    height: 35px;
+    gap: 7px;
+    padding-left: 20px;
+  }
+
+}
+
+
+
+@media (min-width: 576px) and (max-width: 767.98px) {}
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+
+  .code-card {
+    margin-top: 50px;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199.98px) {}
+
+@media (min-width: 1200px) {}

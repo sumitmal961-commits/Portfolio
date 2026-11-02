@@ -1,0 +1,128 @@
+.about-section {
+    position: relative;
+    min-height: 230px;
+    padding: 100px 7% 0;
+    background: #08071c;
+    overflow: hidden;
+}
+
+.about-text {
+    width: 60%;
+    padding-right: 12%;
+}
+
+.about-text h2 {
+    color: #32f5b0;
+    font-size: 22px;
+    margin-bottom: 25px;
+    font-weight: 700;
+}
+
+.about-text p {
+    color: #eeeeee;
+    font-size: 16px;
+    line-height: 1.6;
+    font-weight: 500;
+    text-align: justify;
+    word-spacing: normal;
+    text-align-last: left;
+}
+
+.about-image {
+    width: 350px;
+    position: relative;
+    padding-left: 3%;
+}
+
+.about-image img {
+    width: 400px;
+    height: 75%;
+    display: block;
+    border-radius: 6px;
+    filter: grayscale(100%);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 0 25px rgba(140, 50, 200, 0.15);
+}
+
+.about-label {
+    position: absolute;
+    right: -200px;
+    top: 20px;
+    writing-mode: vertical-rl;
+    transform: rotate(360deg);
+    padding: 15px 10px;
+    background: #6b29a5;
+    color: white;
+    font-weight: 500;
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+
+
+@media (max-width: 575.98px) {
+
+    .about-section {
+        margin-top: -60px;
+    }
+
+    .about-text {
+        width: auto;
+    }
+
+    .about-text p {
+        font-size: 13px;
+        line-height: 1.60;
+    }
+
+    .about-image img {
+        width: 270px;
+    }
+
+    .about-image {
+        justify-content: center;
+        display: flex;
+    }
+
+    .about-text h2 {
+        font-size: 18px;
+        margin-bottom: 10px;
+    }
+
+    .about-label {
+        right: 90px;
+        top: -400px;
+        writing-mode: horizontal-tb;
+        font-size: 12px;
+        padding: 10px 10px;
+    }
+}
+
+
+@media (min-width: 576px) and (max-width: 767.98px) {}
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+
+    .about-label {
+        top: -55%;
+        right: 39%;
+        writing-mode: horizontal-tb;
+        padding: 10px;
+    }
+
+    .about-text {
+        width: 100%;
+        padding: 0;
+    }
+
+    .about-image {
+        width: 100%;
+    }
+
+    .about-image img {
+        margin: auto;
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1199.98px) {}
+
+@media (min-width: 1200px) {}

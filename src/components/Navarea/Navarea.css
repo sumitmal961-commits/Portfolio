@@ -1,0 +1,65 @@
+.portfolio {
+    /* min-height: 100vh; */
+    background: radial-gradient(circle at 75% 40%, #1a1240 0%, transparent 35%), #08071c;
+}
+
+.navbar {
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 4%;
+}
+
+.logo {
+    font-size: 30px !important;
+    font-weight: bold !important;
+    color: #35ff83 !important;
+}
+
+.nav-item {
+    display: flex !important;
+    gap: 35px !important;
+}
+
+.nav-item a {
+    color: #fff !important;
+    text-decoration: none !important;
+    font-size: 14px !important;
+    font-weight: bold !important;
+}
+
+.nav-item a:hover {
+    color: #ff36b9 !important;
+}
+.navbar-toggler:hover{
+    box-shadow: none !important;
+}
+.navbar-toggler:focus{
+    box-shadow: none !important;
+}
+.navbar-toggler-icon i{
+    color: #fff;
+}
+
+@media (max-width: 575.98px) {
+
+    .logo {
+        font-size: 20px !important;
+    }
+}
+
+
+@media (min-width: 576px) and (max-width: 767.98px) {}
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+
+    .navbar-light .navbar-toggler-icon {
+        background-image: none;
+    }
+
+}
+
+@media (min-width: 992px) and (max-width: 1199.98px) {}
+
+@media (min-width: 1200px) {}

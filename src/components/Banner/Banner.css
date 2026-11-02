@@ -1,0 +1,168 @@
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 5%;
+    gap: 60px;
+}
+
+.hero-left {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 43px;
+    line-height: 1.3;
+    font-weight: 700;
+}
+
+.pink {
+    color: #ff31ad;
+}
+
+.green {
+    color: #28f5b4;
+}
+
+.socials {
+    display: flex;
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.socials a {
+    color: #ff35b5;
+    text-decoration: none;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.socials a:hover {
+    color: white;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 40px;
+}
+
+.buttons button {
+    padding: 16px 28px;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.contact {
+    background: transparent;
+    color: white;
+    border: 2px solid #8b52a9;
+}
+
+.resume {
+    background: linear-gradient(90deg, #ff2db2, #df76ff);
+    color: white;
+    border: none;
+}
+
+.contact:hover,
+.resume:hover {
+    transform: translateY(-2px);
+}
+
+.green {
+    color: #00ff88;
+}
+
+.cursor {
+    color: #00ff88;
+    animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+
+    0%,
+    50% {
+        opacity: 1;
+    }
+
+    51%,
+    100% {
+        opacity: 0;
+    }
+}
+
+
+
+@media (max-width: 575.98px) {
+
+
+    .hero {
+   
+        margin-top: -40px;
+    }
+
+    .hero h1 {
+        font-size: 20px;
+    }
+
+    .socials {
+        margin-top: 30px;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .socials a {
+        font-size: 20px;
+    }
+
+    .buttons button {
+        padding: 15px 28px;
+        border-radius: 30px;
+        font-weight: bold;
+        cursor: pointer;
+        font-size: 12px;
+        margin-top: -20px;
+    }
+    .hero-left {
+    margin-bottom: 20px;
+}
+
+
+.code {
+    margin: 0;
+    padding: 15px 11px;
+}
+
+.code-card {
+    width: 660px;
+     height: auto !important;
+}
+
+}
+
+@media (min-width: 576px) and (max-width: 767.98px) {}
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+
+    .logo{
+        font-size: 25px !important;
+    }
+    .hero{
+        padding: 30px;
+    }
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .socials{
+        margin-top: 20px;
+        margin-bottom: -20px;
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1199.98px) {}
+
+@media (min-width: 1200px) {}
