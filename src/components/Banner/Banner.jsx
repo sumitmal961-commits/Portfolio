@@ -59,9 +59,9 @@ function Banner() {
 
               <div className='socials'>
               
-                <a href='https://github.com/sumitmal961-commits' target='_blank' className=''><i class="fa-brands fa-github"></i></a>
+                 <a href='https://github.com/sumitmal961-commits' target='_blank' className=''><i class="fa-brands fa-github"></i></a>
                 <a  href="https://wa.me/9967732894" target='_blank' rel="noopener noreferrer" className=''><i class="fa-brands fa-whatsapp"></i></a>
-                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://www.linkedin.com/in/sumit-mal-5671992b5/"><i class="fa-brands fa-linkedin"></i></a>
               </div>
 
               <div className='buttons'>
